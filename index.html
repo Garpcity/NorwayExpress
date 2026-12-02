@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Utviklingsmiljøet</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f1ea;
+      --paper: #fffcf7;
+      --ink: #1c1915;
+      --muted: #5e584f;
+      --line: #e2dbd0;
+      --accent: #234036;
+      --nav: 15.5rem;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 17px/1.55 "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+    }
+    a { color: var(--accent); }
+    .shell {
+      display: grid;
+      grid-template-columns: var(--nav) minmax(0, 1fr);
+      min-height: 100vh;
+    }
+    aside {
+      position: sticky;
+      top: 0;
+      align-self: start;
+      height: 100vh;
+      overflow: auto;
+      padding: 1.4rem 1rem 2rem 1.2rem;
+      border-right: 1px solid var(--line);
+      background: var(--bg);
+    }
+    aside h1 {
+      font: 600 15px/1.3 system-ui, sans-serif;
+      letter-spacing: 0.01em;
+      margin: 0 0 1rem;
+    }
+    .group {
+      margin: 1rem 0 0.25rem;
+      font: 600 11px/1.2 system-ui, sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    aside nav { display: flex; flex-direction: column; gap: 0.15rem; }
+    aside nav a {
+      color: var(--ink);
+      text-decoration: none;
+      font: 14px/1.3 system-ui, sans-serif;
+      padding: 0.28rem 0.4rem;
+      border-radius: 4px;
+    }
+    aside nav a:hover { background: #e8e2d8; }
+    main { padding: 2.2rem 1.4rem 4rem; }
+    article {
+      max-width: 44rem;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 1.2rem 1.3rem 2rem;
+    }
+    section + section {
+      margin-top: 2.4rem;
+      padding-top: 1.6rem;
+      border-top: 1px solid var(--line);
+    }
+    h1, h2, h3 { font-family: system-ui, sans-serif; line-height: 1.25; }
+    h1 { font-size: 1.7rem; margin: 0 0 0.6rem; }
+    h2 { font-size: 1.15rem; margin: 1.5rem 0 0.45rem; }
+    h3 { font-size: 1rem; margin: 1.1rem 0 0.35rem; }
+    p { margin: 0.55rem 0; }
+    ul, ol { margin: 0.4rem 0 0.7rem; padding-left: 1.2rem; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      background: #efeae2;
+      padding: 0.05em 0.28em;
+    }
+    .table-wrap { overflow-x: auto; margin: 0.7rem 0 1rem; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font: 14px/1.4 system-ui, sans-serif;
+    }
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+      padding: 0.45rem 0.5rem 0.45rem 0;
+    }
+    th { font-size: 12px; letter-spacing: 0.03em; color: var(--muted); }
+    @media (max-width: 800px) {
+      .shell { display: block; }
+      aside {
+        position: sticky;
+        top: 0;
+        height: auto;
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+        z-index: 1;
+      }
+      aside nav { flex-direction: row; flex-wrap: wrap; }
+      main { padding: 1rem 0.7rem 3rem; }
+      article { padding: 1rem 0.9rem 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside>
+      <h1>Utviklingsmiljøet</h1>
+      <p class='group'>Miljøet</p><nav><a href='#oversikt'>Oversikt</a><a href='#samarbeid'>Samarbeid</a><a href='#laering'>Læring</a><a href='#omfang'>Omfang</a><a href='#veikart'>Veikart</a><a href='#bruk'>Bruk</a><a href='#kontrakt'>Kontrakt</a></nav><p class='group'>Mal</p><nav><a href='#mal'>Slik startes et repo</a><a href='#mal-omfang'>Omfang i malen</a><a href='#mal-veikart'>Veikart i malen</a><a href='#mal-signaler'>Signaler i malen</a><a href='#mal-bruk'>Bruk i malen</a><a href='#mal-kontrakt'>Kontrakt i malen</a></nav>
+    </aside>
+    <main>
+      <article>
+        <section id='oversikt'><h1>Utviklingsmiljøet</h1>
+<p>Dette repoet er miljøet forumet bygger løsninger i. Produktet her er måten det utvikles på: tilgang, dokumentasjon, kreditt, beslutninger og læringsløkken. Produktkode for en enkelt AI-løsning hører hjemme i den løsningens eget repo.</p>
+<p>Ett faktum har ett hjem. Kartet under er det eneste stedet som sier hvor noe skrives.</p>
+<div class='table-wrap'><table><thead><tr><th>Sted</th><th>Jobb</th></tr></thead><tbody><tr><td><a href="#samarbeid">docs/samarbeidsgrunnlag.md</a></td><td>Hvordan bedriftene jobber sammen</td></tr><tr><td><a href="#laering">docs/laering.md</a></td><td>Rutinen som gjør hver runde om til kunnskap. Originalen for alle prosjekter</td></tr><tr><td><a href="#omfang">docs/omfang.md</a></td><td>Hva miljøet er, og hva som er utenfor</td></tr><tr><td><a href="#veikart">docs/veikart.md</a></td><td>Prioritert rekkefølge. Ingen status på enkeltoppgaver</td></tr><tr><td>Oppgavelisten i Cursor-prosjektet</td><td>Hver oppgave og statusen den har nå</td></tr><tr><td><a href="#kontrakt">AGENTS.md</a></td><td>Kort kontrakt som agenten får med i hver kjøring</td></tr><tr><td>Prosjektets Context</td><td>Det som er lært. Minnet, ikke rutinen</td></tr><tr><td><a href="#bruk">docs/bruksanvisning.md</a></td><td>Hvordan en deltaker bruker miljøet</td></tr></tbody></table></div>
+<p>Nye løsninger startes fra <a href="#mal">mal/prosjekt</a>. Malen bærer kontrakten og plass til prosjektets egne signaler. Den bærer ikke en omskrivning av læringsløkken.</p>
+<h2>Før noen inviteres</h2>
+<p>Disse feltene er åpne. Teamet opprettes når de fire første er fylt inn i samarbeidsgrunnlaget.</p>
+<ul><li>Navn på forumet</li><li>Admin</li><li>Beslutningsgruppe</li><li>Månedstak for teamet og standardtak per person</li><li>Første løsning, kan stå åpen</li></ul></section><section id='samarbeid'><h1>Samarbeidsgrunnlag</h1>
+<p>Dette dokumentet godkjennes før teamet opprettes og før noen inviteres. Det beskriver hvordan bedriftene jobber sammen. Spesifikasjonen av en AI-løsning skrives i den løsningens repo, i <code>docs/omfang.md</code>, før kode.</p>
+<h2>Fellesskapet</h2>
+<p>Én person, én konto, på dette teamet. På Teams-planen kan en konto tilhøre ett team om gangen. Den som allerede sitter i bedriftens eget team, bruker en egen konto til forumarbeidet.</p>
+<p>Invitasjon skjer med e-post fra admin. Invitasjonslenken deles ikke fritt. Hver bedrifts interne kode blir værende i bedriftens egen git-organisasjon. Cursor-appen installeres bare på forumets organisasjon, og bare på de repoene agentene skal kunne nå.</p>
+<div class='table-wrap'><table><thead><tr><th>Lag</th><th>Hva det avgrenser</th><th>Hvem som slipper inn</th></tr></thead><tbody><tr><td>Team</td><td>Hvem som kan inviteres til et prosjekt</td><td>Bare inviterte kontoer</td></tr><tr><td>Repo</td><td>Hvilken kode en agent kan lese og endre</td><td>Bare de med skriverett i git</td></tr><tr><td>Prosjekt</td><td>Oppgaveliste og delt kontekst</td><td>Bare inviterte som også har repo-tilgang</td></tr></tbody></table></div>
+<p>Ett repo og ett prosjekt per løsning. Hemmeligheter ligger i Secrets og merkes som runtime secrets. Prosjektinnhold skrives ikke i teamregler, brukerregler eller det personlige lageret.</p>
+<h2>Forbruk</h2>
+<p>Teamet er den felles kontoen. Hvert betalt sete har sin egen ukentlige pott, som ikke kan flyttes til en annen person. Merbruk og tredjepartsmodeller trekkes fra én felles forhåndsbetalt saldo.</p>
+<p>Admin setter ett månedstak for teamet, ett standardtak per person, og egne tak der noen skal ha mer eller mindre. Hver person ser sitt eget forbruk. En chat trekkes fra den som sendte meldingen. Det finnes ikke et kreditt-tak per prosjekt.</p>
+<h2>Hva som blir produkt</h2>
+<p>Hovedgrenen er produktet. Agentene åpner pull requests og merger ikke selv.</p>
+<div class='table-wrap'><table><thead><tr><th>Status</th><th>Hvem som setter den</th><th>Hva som skjer</th></tr></thead><tbody><tr><td>Forslag</td><td>Hvem som helst, via sin koordinator</td><td>Ideen registreres. Ingen kode skrives.</td></tr><tr><td>Vedtatt</td><td>Beslutningsgruppen</td><td>Oppgaven kan bygges, innenfor omfanget.</td></tr><tr><td>Pågår</td><td>Den som utfører oppgaven</td><td>Koordinatoren setter agenter i gang.</td></tr><tr><td>Til gjennomgang</td><td>Koordinatoren, når PR er åpen</td><td>Bugbot, tester og påkrevd gjennomgang.</td></tr><tr><td>Ferdig</td><td>Den som har merge-rett</td><td>Endringen ligger på hovedgrenen.</td></tr></tbody></table></div>
+<p>Hovedgrenen låses i git. Bare beslutningsgruppen merger. Endringer krever gjennomgang fra CODEOWNERS, grønne tester og Bugbot-sjekken med feil ved uløste funn.</p>
+<h2>Dokumentasjon</h2>
+<div class='table-wrap'><table><thead><tr><th>Sted</th><th>Jobb</th><th>Oppdateres når</th></tr></thead><tbody><tr><td>Dette dokumentet</td><td>Hvordan forumet fungerer</td><td>Måten å jobbe på endres</td></tr><tr><td><a href="#laering">laering.md</a></td><td>Rutinen som gjør hver runde om til kunnskap</td><td>Selve læringsrutinen endres</td></tr><tr><td><code>docs/omfang.md</code> i løsningen</td><td>Hva løsningen er</td><td>Beslutningsgruppen endrer omfanget</td></tr><tr><td><code>docs/veikart.md</code></td><td>Prioritert rekkefølge, uten oppgavestatus</td><td>Prioriteten endres</td></tr><tr><td>Oppgavelisten</td><td>Hver oppgave og statusen nå</td><td>En oppgave opprettes eller flyttes</td></tr><tr><td><code>AGENTS.md</code></td><td>Kort kontrakt i hver kjøring</td><td>Noe skal gjelde for alt videre arbeid</td></tr><tr><td>Context</td><td>Det som er lært</td><td>En læringspost sier at neste agent må vite det</td></tr><tr><td><code>docs/bruksanvisning.md</code></td><td>Hvordan et menneske bruker funksjonene</td><td>Samme endring som endrer funksjonen</td></tr></tbody></table></div>
+<h2>Åpne felt</h2>
+<div class='table-wrap'><table><thead><tr><th>Felt</th><th>Fylles ut med</th><th>Styrer</th></tr></thead><tbody><tr><td>Navn på forumet</td><td>Teamnavn og navn på git-organisasjonen</td><td>Hvor folk blir invitert</td></tr><tr><td>Admin</td><td>Minst én person</td><td>Medlemmer, kreditt, påfyll og teamtak</td></tr><tr><td>Beslutningsgruppe</td><td>Få navngitte personer</td><td>Hva som blir Vedtatt, og endringer i omfang</td></tr><tr><td>Månedstak for teamet</td><td>Ett beløp</td><td>Når felles merbruk stopper</td></tr><tr><td>Standardtak per person</td><td>Ett beløp</td><td>Hvor mye én person kan trekke av felles kreditt</td></tr><tr><td>Første løsning</td><td>Kan stå åpen</td><td>Omfangsdokumentet i det første repoet</td></tr></tbody></table></div></section><section id='laering'><h1>Læring og optimalisering</h1>
+<p>Originalen for læringsrutinen. Prosjektene bærer kontrakten i sin <code>AGENTS.md</code> og sine egne signaler i sin <code>docs/laering.md</code>. De bærer ikke hver sin omskrivning av løkken.</p>
+<p>Context er minnet. Dette dokumentet er måten minnet blir til, og måten løkken selv blir kortere og sikrere.</p>
+<h2>Loop engineering</h2>
+<p>Hvert trinn stiller ett spørsmål, har en eier, og har en konsekvens når svaret er nei. Agenten kan gjenta bygg og test. Et menneske avgjør retning, gjennomgang og hva som skal gjelde videre. En sjekk uten konsekvens er en logg. En svak test gjør agenten flink til å bestå en svak test.</p>
+<h2>To lag</h2>
+<div class='table-wrap'><table><thead><tr><th>Lag</th><th>Løkken forbedrer</th><th>Fast instruks</th><th>Minne</th><th>Menneskeport</th></tr></thead><tbody><tr><td>Utviklingsmiljøet</td><td>Måten alle prosjekter bygges på</td><td>Samarbeidsgrunnlaget og denne katalogens <code>AGENTS.md</code></td><td>Miljøprosjektets Context</td><td>Beslutningsgruppen</td></tr><tr><td>Hvert produktprosjekt</td><td>Den løsningen</td><td>Prosjektets <code>AGENTS.md</code></td><td>Prosjektets Context</td><td>Prosjektets beslutningsgruppe</td></tr></tbody></table></div>
+<p>Miljøet er det første prosjektet. Produktet det bygger, er måten det utvikles på.</p>
+<h2>Tre løkker</h2>
+<div class='table-wrap'><table><thead><tr><th>Løkke</th><th>Spørsmål</th><th>Hvem som gjentar</th><th>Den stopper når</th></tr></thead><tbody><tr><td>Arbeid</td><td>Ble denne ene endringen riktig?</td><td>Agenten, mot en sjekk skrevet før koden</td><td>Sjekken består, eller samme feil er forsøkt tre ganger</td></tr><tr><td>Læring</td><td>Hva må neste runde vite?</td><td>Den som gjennomgår, etter merge</td><td>Kunnskapen har fått ett hjem</td></tr><tr><td>Metode</td><td>Er løkken for svak eller for langsom?</td><td>Beslutningsgruppen når samme signal har kommet tre ganger</td><td>Rutinen eller miljøet er endret, og neste runde kan måle det</td></tr></tbody></table></div>
+<p>Arbeidsløkken retter koden. Læringsløkken flytter kunnskapen til ett hjem. Metodeløkken endrer selve måten det jobbes på.</p>
+<h2>Signalene i en runde</h2>
+<div class='table-wrap'><table><thead><tr><th>Trinn</th><th>Spørsmål</th><th>Eier</th><th>Konsekvens når svaret er nei</th></tr></thead><tbody><tr><td>Forstå</td><td>Er oppgaven Vedtatt og innenfor omfanget?</td><td>Beslutningsgruppen</td><td>Den blir stående som Forslag. Ingen kode skrives.</td></tr><tr><td>Plan</td><td>Er endringen liten, og er filene navngitt?</td><td>Personen som eier oppgaven</td><td>Planen smales inn før kode finnes.</td></tr><tr><td>Bygg og test</td><td>Består sjekken som ble skrevet fra akseptkriteriene?</td><td>CI</td><td>Tilbake til bygg. Tre forsøk, deretter stopp.</td></tr><tr><td>Gjennomgang</td><td>Gjør endringen det som ble avtalt, og er bruksanvisningen med?</td><td>Reviewer</td><td>Tilbake til plan. Merge venter.</td></tr><tr><td>Etterpå</td><td>Viste feil, bruk eller gjentakelse noe neste runde må vite?</td><td>Den som merger</td><td>Én læringspost, og metodeløkke hvis signalet er kjent fra før.</td></tr></tbody></table></div>
+<p>Akseptkriteriene skrives før koden. Testene kommer fra de kriteriene. En endring av testene krever et menneske. Planen navngir filene som kan endres. Noe utenfor den listen er en ny oppgave. Når agenten treffer grensen, rører tilgang eller hemmeligheter, eller vil endre en test, stopper den og rapporterer hva som er forsøkt.</p>
+<h2>Hvor kunnskapen legges</h2>
+<div class='table-wrap'><table><thead><tr><th>Kunnskapen er</th><th>Hjem</th></tr></thead><tbody><tr><td>En feil som ikke skal komme tilbake</td><td>En test som feiler før rettelsen og består etter</td></tr><tr><td>Noe neste agent i dette prosjektet må vite</td><td>Én post i prosjektets Context</td></tr><tr><td>Noe en bruker av løsningen må vite</td><td>Bruksanvisningen, i samme pull request</td></tr><tr><td>Noe som skal gjelde i hver kjøring i prosjektet</td><td>Prosjektets <code>AGENTS.md</code>, i få setninger</td></tr><tr><td>Noe som skal gjelde i alle prosjekter, eller i måten miljøet er bygget</td><td>Denne rutinen, samarbeidsgrunnlaget eller miljøets <code>AGENTS.md</code></td></tr></tbody></table></div>
+<h2>Læringsposten</h2>
+<p>Etter merge skrives én post når neste runde ellers ville gjentatt en feil, mistet et brukerrettet faktum, eller brukt en svak sjekk på nytt. En runde som ikke lærte noe slikt, etterlater ingen post.</p>
+<div class='table-wrap'><table><thead><tr><th>Felt</th><th>Innhold</th></tr></thead><tbody><tr><td>Signal</td><td>Det som ble observert</td></tr><tr><td>Spørsmål</td><td>Hvilket spørsmål signalet svarte på</td></tr><tr><td>Konsekvens</td><td>Rettingen som allerede er tatt</td></tr><tr><td>Hjem</td><td>Testen, Context, bruksanvisningen, <code>AGENTS.md</code> eller miljøet</td></tr><tr><td>Metode</td><td>Om løkken selv skal endres. Tomt betyr nei</td></tr></tbody></table></div>
+<h2>Optimalisering</h2>
+<p>Metodeløkken starter når samme signal har kommet tre ganger, eller når en runde ikke hadde noe signal å handle på.</p>
+<ul><li>Hvilket trinn manglet et signal?</li><li>Hvilket signal kom for sent til å kunne brukes?</li><li>Hvilken sjekk kunne bestås selv om oppførselen var feil?</li></ul>
+<p>Endringen er en sterkere sjekk eller en kortere vei til signalet. Rundene etterpå er målingen. Kommer det samme signalet igjen, virket ikke endringen.</p>
+<h2>I alle prosjekter</h2>
+<p>En endring av denne rutinen er en Vedtatt oppgave i miljøet. Deretter oppdateres kontrakten i <a href="#mal-kontrakt">mal/prosjekt/AGENTS.md</a> og i hvert eksisterende prosjekt, gjennom det prosjektets egen gjennomgang.</p>
+<h2>Signalene miljøet selv følger</h2>
+<div class='table-wrap'><table><thead><tr><th>Signal i miljøet</th><th>Hjem for kunnskapen</th></tr></thead><tbody><tr><td>En agent begynte å bygge en oppgave som bare var Forslag</td><td>Kontrakten i <code>AGENTS.md</code>, og merge-regelen som krever status Vedtatt</td></tr><tr><td>Noe fra ett prosjekt ble synlig i et annet</td><td>Tilgangsreglene i samarbeidsgrunnlaget</td></tr><tr><td>Felles kreditt ble brukt opp av én person eller én modell</td><td>Månedstaket og setevalget</td></tr><tr><td>Bruksanvisningen var utdatert etter merge</td><td>Gjennomgangssjekken: dokumentasjon i samme pull request</td></tr><tr><td>Samme agentfeil i flere prosjekter</td><td>Miljøets <code>AGENTS.md</code> og malen, slik at nye prosjekter arver rettelsen</td></tr></tbody></table></div></section><section id='omfang'><h1>Omfang for utviklingsmiljøet</h1>
+<h2>Formål</h2>
+<p>Gi bedriftene ett felles sted å utvikle AI-løsninger, med skilt tilgang mellom prosjekter, felles kreditt med tak per person, og en beslutning om hva som blir med i sluttproduktet.</p>
+<h2>Med i miljøet</h2>
+<ul><li>Samarbeidsgrunnlaget og kartet over dokumentasjonen.</li><li>Læringsløkken, og den korte kontrakten hvert prosjekt arver.</li><li>Malen et nytt løsningsrepo startes fra.</li><li>Reglene for team, repo og prosjekt, og for hva som kan merges.</li></ul>
+<h2>Utenfor</h2>
+<ul><li>Produktkode for en enkelt AI-løsning. Den ligger i den løsningens repo, og omfanget der skrives før kode.</li><li>Bedriftenes interne kode og git-organisasjoner.</li><li>En spesifisert første løsning, til den er valgt.</li></ul>
+<h2>Beslutning</h2>
+<p>Beslutningsgruppen er ikke navngitt ennå. Inntil den er det, endres ikke omfang, læringsrutine eller agentkontrakt som om de var vedtatt av forumet. Feltet fylles ut i <a href="#samarbeid">samarbeidsgrunnlag.md</a>.</p>
+<h2>Kjent uenighet</h2>
+<p>Ingen punkter er registrert.</p></section><section id='veikart'><h1>Veikart for utviklingsmiljøet</h1>
+<p>Rekkefølgen under er prioriteten. Status på enkeltoppgaver føres i oppgavelisten i Cursor-prosjektet, ikke her.</p>
+<ol><li>Fylle inn navn på forumet, admin, beslutningsgruppe og de to kredittakene.</li><li>Opprette teamet og git-organisasjonen, og invitere mot samarbeidsgrunnlaget.</li><li>Låse hovedgrenen: merge bare for beslutningsgruppen, påkrevd gjennomgang, grønne tester, Bugbot med feil ved uløste funn.</li><li>Kjøre læringsløkken på miljøet selv, med signalene i <a href="#laering">laering.md</a>.</li><li>Når den første løsningen er valgt: opprette repo fra <a href="#mal">mal/prosjekt</a>, skrive omfang, veikart og prosjektets signaler, og la bruksanvisningen være tom til første funksjon finnes.</li></ol>
+<p>Kode i en løsning starter etter punkt 5, ikke før omfanget der er skrevet.</p></section><section id='bruk'><h1>Bruksanvisning for utviklingsmiljøet</h1>
+<p>Slik bruker en deltaker miljøet. Når en funksjon i miljøet endres, oppdateres denne filen i samme endring.</p>
+<h2>Finne frem</h2>
+<p>Start i <a href="#oversikt">README.md</a>. Reglene for samarbeid ligger i <a href="#samarbeid">samarbeidsgrunnlag.md</a>. Løkken som gjør arbeid om til kunnskap, ligger i <a href="#laering">laering.md</a>. Hva miljøet skal være, ligger i <a href="#omfang">omfang.md</a>. Rekkefølgen på det som gjenstår, ligger i <a href="#veikart">veikart.md</a>.</p>
+<h2>Delta</h2>
+<ol><li>Be admin invitere e-postadressen din til teamet. Bruk en konto som ikke allerede sitter i et annet Cursor-team.</li><li>Koble din egen git-konto. Tilgang til et repo følger skriveretten din der, ikke teammedlemskapet.</li><li>Åpne bare de prosjektene du er invitert til, og som du har repo-tilgang til.</li></ol>
+<p>Hemmeligheter legges i Secrets og merkes som runtime secrets. De skrives ikke i chat, i Context eller i disse dokumentene.</p>
+<h2>Føre en idé til produkt</h2>
+<ol><li>Be koordinatoren registrere ideen som Forslag. Ingen kode skrives.</li><li>Beslutningsgruppen tar stilling. Ved ja flyttes oppgaven til Vedtatt.</li><li>Den som skal utføre den, ber sin koordinator ta oppgaven. Akseptkriteriene skrives før kode, og planen navngir filene.</li><li>Agenten åpner en pull request. Tre forsøk på samme feil, deretter stopper den og rapporterer.</li><li>Reviewer sjekker at endringen gjør det som ble avtalt, og at denne bruksanvisningen er oppdatert hvis oppførselen endret seg.</li><li>Merge til hovedgrenen er beslutningen om at det er med. Oppgaven går til Ferdig.</li><li>Etter merge skrives en læringspost bare når neste runde må vite det. Formatet står i <a href="#laering">laering.md</a>.</li></ol>
+<h2>Starte en ny løsning</h2>
+<p>Kopier <a href="#mal">mal/prosjekt</a> til det nye repoet. Fyll inn omfang, veikart og prosjektets egne signaler. La bruksanvisningen være tom til den første funksjonen finnes. Den korte kontrakten i malens <code>AGENTS.md</code> skal beholdes. Løkken i <a href="#laering">laering.md</a> skrives ikke om.</p>
+<h2>Det som ennå ikke er opprettet</h2>
+<p>Team, git-organisasjon og navngitt beslutningsgruppe finnes ikke før de åpne feltene i samarbeidsgrunnlaget er fylt inn. Inntil da er disse filene grunnlaget gruppen tar stilling til. De er ikke et vedtak fra et forum som ennå ikke er invitert.</p></section><section id='kontrakt'><h1>Instruks for agenter i utviklingsmiljøet</h1>
+<p>Dette repoet er miljøet. Arbeidet her endrer måten prosjektene bygges på. Produktkode for en AI-løsning skal ikke legges i dette repoet.</p>
+<p>Les <a href="#omfang">docs/omfang.md</a> for hva miljøet er, og <a href="#laering">docs/laering.md</a> for løkken. Denne filen er kontrakten hver kjøring starter med.</p>
+<h2>Før kode</h2>
+<ul><li>Oppgaven står som Vedtatt og ligger innenfor omfanget.</li><li>Akseptkriteriene er skrevet.</li><li>Endring av denne filen, av læringsrutinen eller av samarbeidsgrunnlaget venter på beslutningsgruppen.</li></ul>
+<h2>Plan</h2>
+<ul><li>Navngi filene som kan endres.</li><li>Noe utenfor den listen er en ny oppgave.</li></ul>
+<h2>Test</h2>
+<ul><li>Sjekken kommer fra akseptkriteriene.</li><li>Endring av en slik sjekk krever et menneske.</li></ul>
+<h2>Forsøk</h2>
+<ul><li>Samme feil forsøkes tre ganger.</li><li>Deretter stopper du og rapporterer hva som er forsøkt.</li><li>Stopp også hvis arbeidet rører tilgang, hemmeligheter eller en test.</li></ul>
+<h2>Etter merge</h2>
+<ul><li>Skriv én læringspost i Context bare når neste runde ellers ville gjentatt en feil, mistet et deltakerrettet faktum, eller brukt en svak sjekk på nytt.</li><li>Posten har ett hjem: test, Context, bruksanvisning, denne filen, eller samarbeidsgrunnlaget.</li><li>Samme signal tre ganger åpner metodeløkken. Den endrer rutinen eller miljøet. Rundene etterpå er målingen.</li></ul>
+<h2>Hjem</h2>
+<ul><li>Feil som ikke skal tilbake: en test som feiler før rettelsen og består etter.</li><li>Noe neste agent i dette repoet må vite: Context.</li><li>Noe en deltaker må vite: docs/bruksanvisning.md, i samme endring.</li><li>Noe som skal gjelde i hver kjøring her: denne filen, i få setninger.</li><li>Noe som skal gjelde i alle produktprosjekter: docs/laering.md og mal/prosjekt.</li></ul></section><section id='mal'><h1>Mal for et nytt løsningsprosjekt</h1>
+<p>Kopier innholdet i denne mappen til roten av det nye repoet.</p>
+<p>Behold <code>AGENTS.md</code> og regelen i <code>.cursor/rules</code>. Fyll inn <code>docs/omfang.md</code> før noen ber en agent skrive kode. Fyll inn signalene i <code>docs/laering.md</code>. La <code>docs/bruksanvisning.md</code> beskrive funksjoner etter hvert som de merges.</p>
+<p>Ikke kopier utviklingsmiljøets samarbeidsgrunnlag inn hit, og ikke skriv om læringsløkken. Originalen eies av miljøet.</p></section><section id='mal-omfang'><h1>Omfang</h1>
+<p>Skriv dette ferdig før kode. Beslutningsgruppen eier filen.</p>
+<h2>Formål</h2>
+<p>Hvilket problem løsningen skal løse, og for hvem.</p>
+<h2>Med i produktet</h2>
+<p>Det som skal virke i første versjon.</p>
+<h2>Utenfor</h2>
+<p>Det som er foreslått, men ikke skal bygges nå.</p>
+<h2>Beslutning</h2>
+<p>Navnene som kan flytte en oppgave til Vedtatt og endre dette dokumentet.</p>
+<h2>Kjent uenighet</h2>
+<p>Punkter bedriftene er uenige om, som venter på avklaring.</p></section><section id='mal-veikart'><h1>Veikart</h1>
+<p>Prioritert rekkefølge av utfall. Status på enkeltoppgaver føres i oppgavelisten i prosjektet, ikke her.</p>
+<ol><li>Omfanget er skrevet og tatt stilling til.</li><li>Første utfall som skal kunne brukes.</li><li>Det som bevisst venter.</li></ol></section><section id='mal-signaler'><h1>Signalene i dette prosjektet</h1>
+<p>De delte trinnene eies av utviklingsmiljøet, i dokumentet «Læring og optimalisering». Denne filen lister bare det som er særegent her. Den skrives om når en sjekk, en reviewer eller definisjonen av ferdig endres.</p>
+<h2>Sjekker</h2>
+<p>Hvilke tester, forhåndsvisninger og andre signaler som må bestå før merge. Hver sjekk har ett spørsmål, en eier og en konsekvens når svaret er nei.</p>
+<div class='table-wrap'><table><thead><tr><th>Sjekk</th><th>Spørsmål</th><th>Eier</th><th>Konsekvens</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+<h2>Gjennomgang</h2>
+<p>Hvem som må lese en pull request før den kan merges.</p>
+<h2>Ferdig</h2>
+<p>Hva som skal være sant i produktet før en oppgave går til Ferdig, utover at den er merget.</p></section><section id='mal-bruk'><h1>Bruksanvisning</h1>
+<p>Hvordan et menneske bruker funksjonene i denne løsningen. Filen oppdateres i samme pull request som endrer funksjonen.</p>
+<p>Ingen funksjoner er beskrevet ennå. Første avsnitt skrives når den første funksjonen merges.</p></section><section id='mal-kontrakt'><h1>Instruks for agenter i dette prosjektet</h1>
+<p>Kontrakten under er felles for alle løsninger. De delte trinnene står i utviklingsmiljøets dokument «Læring og optimalisering». Denne filen gjentas ikke som en egen forklaring av løkken.</p>
+<p>Les <code>docs/omfang.md</code> før du bygger. Les <code>docs/laering.md</code> for hvilke signaler som gjelder akkurat her.</p>
+<h2>Før kode</h2>
+<ul><li>Oppgaven står som Vedtatt og ligger innenfor omfanget.</li><li>Akseptkriteriene er skrevet.</li></ul>
+<h2>Plan</h2>
+<ul><li>Navngi filene som kan endres.</li><li>Noe utenfor den listen er en ny oppgave.</li></ul>
+<h2>Test</h2>
+<ul><li>Sjekken kommer fra akseptkriteriene og fra signalene i <code>docs/laering.md</code>.</li><li>Endring av en slik sjekk krever et menneske.</li></ul>
+<h2>Forsøk</h2>
+<ul><li>Samme feil forsøkes tre ganger.</li><li>Deretter stopper du og rapporterer hva som er forsøkt.</li><li>Stopp også hvis arbeidet rører tilgang, hemmeligheter eller en test.</li></ul>
+<h2>Etter merge</h2>
+<ul><li>Skriv én læringspost i Context bare når neste runde må vite det. Ett hjem.</li><li>Brukeranvisningen oppdateres i samme endring når en funksjon endres.</li><li>Samme signal tre ganger åpner metodeløkken. En endring av selve løkken tas i utviklingsmiljøet, og kontrakten her oppdateres etterpå.</li></ul></section>
+      </article>
+    </main>
+  </div>
+</body>
+</html>
