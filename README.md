@@ -19,10 +19,4 @@ Nye løsninger startes fra [mal/prosjekt](mal/prosjekt). Malen bærer kontrakten
 
 ## Før noen inviteres
 
-Disse feltene er åpne. Teamet opprettes når de fire første er fylt inn i samarbeidsgrunnlaget.
-
-- Navn på forumet
-- Admin
-- Beslutningsgruppe
-- Månedstak for teamet og standardtak per person
-- Første løsning, kan stå åpen
+Navn, admin, beslutningsgruppe og kredittene står i [docs/samarbeidsgrunnlag.md](docs/samarbeidsgrunnlag.md). Teamet og git-organisasjonen opprettes med de verdiene. Den første løsningen står åpen.

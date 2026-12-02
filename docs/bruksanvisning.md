@@ -30,4 +30,4 @@ Kopier [mal/prosjekt](../mal/prosjekt) til det nye repoet. Fyll inn omfang, veik
 
 ## Det som ennå ikke er opprettet
 
-Team, git-organisasjon og navngitt beslutningsgruppe finnes ikke før de åpne feltene i samarbeidsgrunnlaget er fylt inn. Inntil da er disse filene grunnlaget gruppen tar stilling til. De er ikke et vedtak fra et forum som ennå ikke er invitert.
+Beslutningsgruppen er navngitt i [samarbeidsgrunnlag.md](samarbeidsgrunnlag.md). Team og git-organisasjon er ikke opprettet. Inntil de finnes, er disse filene grunnlaget. De er ikke et vedtak fra et forum som ennå ikke er invitert.
