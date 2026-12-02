@@ -1,0 +1,12 @@
+---
+description: Beslutning og læringsløkke i utviklingsmiljøet
+alwaysApply: true
+---
+
+Bare oppgaver med status Vedtatt skal bygges. Akseptkriterier skrives før kode, og planen navngir filene som kan endres.
+
+Samme feil forsøkes tre ganger. Deretter stopper agenten og rapporterer. Tilgang, hemmeligheter og endring av tester krever et menneske.
+
+Etter merge skrives en læringspost bare når neste runde må vite det, og den får ett hjem. Samme signal tre ganger åpner metodeløkken.
+
+Originalen for løkken er docs/laering.md. Kontrakten for hver kjøring er AGENTS.md. Omfanget er docs/omfang.md. Produktkode for en enkelt løsning hører ikke hjemme i dette repoet.

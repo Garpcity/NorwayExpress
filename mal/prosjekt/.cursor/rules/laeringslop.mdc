@@ -1,0 +1,10 @@
+---
+description: Beslutning og læringskontrakt i løsningsprosjektet
+alwaysApply: true
+---
+
+Bare oppgaver med status Vedtatt skal bygges, og bare innenfor docs/omfang.md. Akseptkriterier skrives før kode. Planen navngir filene som kan endres.
+
+Samme feil forsøkes tre ganger, deretter stopp og rapport. Tilgang, hemmeligheter og endring av tester krever et menneske.
+
+Etter merge skrives en læringspost bare når neste runde må vite det. Bruksanvisningen oppdateres i samme endring som funksjonen. Signalene i dette prosjektet står i docs/laering.md. Den felles løkken eies av utviklingsmiljøet.
