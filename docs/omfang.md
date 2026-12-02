@@ -19,7 +19,7 @@ Gi bedriftene ett felles sted å utvikle AI-løsninger, med skilt tilgang mellom
 
 ## Beslutning
 
-Beslutningsgruppen er ikke navngitt ennå. Inntil den er det, endres ikke omfang, læringsrutine eller agentkontrakt som om de var vedtatt av forumet. Feltet fylles ut i [samarbeidsgrunnlag.md](samarbeidsgrunnlag.md).
+Beslutningsgruppen er navngitt i [samarbeidsgrunnlag.md](samarbeidsgrunnlag.md). Omfang, læringsrutine og agentkontrakt endres av den gruppen.
 
 ## Kjent uenighet
 

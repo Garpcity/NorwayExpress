@@ -49,13 +49,15 @@ Hovedgrenen låses i git. Bare beslutningsgruppen merger. Endringer krever gjenn
 | Context | Det som er lært | En læringspost sier at neste agent må vite det |
 | `docs/bruksanvisning.md` | Hvordan et menneske bruker funksjonene | Samme endring som endrer funksjonen |
 
-## Åpne felt
+## Vedtatte felt
 
-| Felt | Fylles ut med | Styrer |
+Vedtatt 3. desember 2026. Teamet og git-organisasjonen opprettes med disse verdiene. Den første løsningen står åpen.
+
+| Felt | Verdi | Styrer |
 |---|---|---|
-| Navn på forumet | Teamnavn og navn på git-organisasjonen | Hvor folk blir invitert |
-| Admin | Minst én person | Medlemmer, kreditt, påfyll og teamtak |
-| Beslutningsgruppe | Få navngitte personer | Hva som blir Vedtatt, og endringer i omfang |
-| Månedstak for teamet | Ett beløp | Når felles merbruk stopper |
-| Standardtak per person | Ett beløp | Hvor mye én person kan trekke av felles kreditt |
-| Første løsning | Kan stå åpen | Omfangsdokumentet i det første repoet |
+| Navn på forumet | NorwayExpress | Teamnavn og navn på git-organisasjonen. Hvor folk blir invitert |
+| Admin | Kevin, kevin@stillwater.no | Medlemmer, kreditt, påfyll og teamtak |
+| Beslutningsgruppe | Kevin, kevin@stillwater.no | Hva som blir Vedtatt, og endringer i omfang |
+| Månedstak for teamet | 500 USD | Når felles merbruk stopper |
+| Standardtak per person | 50 USD | Hvor mye én person kan trekke av felles kreditt |
+| Første løsning | Står åpen | Omfangsdokumentet i det første repoet |
